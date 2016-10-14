@@ -1,8 +1,7 @@
 ####Hvað er Markdown?
 https://help.github.com/articles/markdown-basics/<br>
 http://en.wikipedia.org/wiki/Markdown
-
-####Góðar glósur um Git
+####Github
 https://help.github.com/articles/set-up-git/ 
 ####Allt um Git
 https://git-scm.com/doc
