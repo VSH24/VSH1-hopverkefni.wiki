@@ -1,0 +1,1 @@
+&copy; Guðmundur Jón Guðjónsson
