@@ -6,7 +6,7 @@ Nemendur vinna saman í hóp (2-3) og velja sér tölvuleik til að fjalla um.
 Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 <ol>
 	<li>Viðfangsefni valið
-		<ol type="A">
+		<ol style="list-style-type: lower-alpha;">
 			<li>Github geymsla stofnuð utanum verkefnið</li>
 			<li>Verkefnaáætlun gerð</li>
 			<li>Tímaáætlun gerð</li>
