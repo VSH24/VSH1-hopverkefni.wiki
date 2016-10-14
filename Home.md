@@ -14,6 +14,8 @@ Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 		</ol>
 </ul>
 
-Öll skipulagning og undirbúningsvinna á að birta á geymslunniþ
-Vefsíða er búin til um tölvueikinn.
+Öll skipulagning og undirbúningsvinna á að birta á geymslunni.
+Vefsíða er búin til um tölvueikinn og hún birt á tsuts.tskoli.is
 Vefsíðan á að vera á íslensku eða móðurmáli nemenda.
+
+Tenglar á allar vefsíðurnar verða settar hér á wikisíðuna - hópverkefni VSH1 2016
