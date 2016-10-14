@@ -14,7 +14,8 @@ Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 		</ol>
 </ul>
 
-Öll skipulagning og undirbúningsvinna á að birta á geymslunni og setja inn heimildaskrá á wikisíðuna sína.
+Öll skipulagning og undirbúningsvinna á að birta á geymslunni, Setjið inn heimildaskrá á wikisíðuna.
+
 Vefsíða er búin til um tölvueikinn og hún birt á tsuts.tskoli.is
 Vefsíðan á að vera á íslensku eða á móðurmáli nemenda.
 
