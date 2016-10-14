@@ -18,4 +18,4 @@ Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 Vefsíða er búin til um tölvueikinn og hún birt á tsuts.tskoli.is
 Vefsíðan á að vera á íslensku eða á móðurmáli nemenda.
 
-Tenglar á allar vefsíðurnar verða settar hér á wikisíðuna - hópverkefni VSH1 2016
+Tenglar á allar vefsíðurnar verða settar hér á wikisíðuna - <a href="https://github.com/VSH24/VSH1-hopverkefni/wiki/H%C3%B3pverkefni-VSH1-hausti%C3%B0-2016">hópverkefni VSH1 2016</a>
