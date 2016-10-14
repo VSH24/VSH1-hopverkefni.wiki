@@ -12,7 +12,6 @@ Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 			<li>Tímaáætlun gerð</li>
 			<li>Verkefnaskipting gerð</li>
 		</ol>
-	</li>
 </ul>
 
 Öll skipulagning og undirbúningsvinna á að birta á geymslunniþ
