@@ -1,4 +1,6 @@
-Hér koma tenglar á vefsíður hópanna.
+Hér koma tenglar á vefsíður hópanna. Vefsíðurnar birtast í tímaröð
 
-Arcade games
+
+
+
 
