@@ -10,5 +10,3 @@ https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf
 
 http://jameswillweb.github.io/github-for-web-designers/
 
-####Hér eru fleiri tenglar að lesefni sem snýr að undirbúningi og skipulagningu vefs.
-https://github.com/VSH24/Undirbuningsvinna/wiki
