@@ -31,7 +31,7 @@
 			<li>Nafn</li>
 			<li>Nafn</li>
 		</ul>
-	<li>Vefur:</li>
+	<li>Vefur:
 		<ul>
 			<li>Nafn</li>
 			<li>Nafn</li>
