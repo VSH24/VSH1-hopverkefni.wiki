@@ -7,7 +7,7 @@ Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 <ul>
 	<li>Viðfangsefni valið
 		<ol style="list-style-type: lower-alpha;">
-			<li>Github geymsla stofnuð utanum verkefnið</li>
+			<li>Github geymsla (<i>e. Repository</i>)stofnuð utanum verkefnið</li>
 			<li>Verkefnaáætlun gerð</li>
 			<li>Tímaáætlun gerð</li>
 			<li>Verkefnaskipting gerð</li>
