@@ -2,6 +2,8 @@
 https://help.github.com/articles/markdown-basics/<br>
 http://en.wikipedia.org/wiki/Markdown
 ####Github
+https://guides.github.com/activities/hello-world/
+####Git
 https://help.github.com/articles/set-up-git/ 
 ####Allt um Git
 https://git-scm.com/doc
