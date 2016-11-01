@@ -3,6 +3,7 @@ https://help.github.com/articles/markdown-basics/<br>
 http://en.wikipedia.org/wiki/Markdown
 ####Github
 https://guides.github.com/activities/hello-world/
+https://www.taniarascia.com/getting-started-with-git/
 ####Git
 https://help.github.com/articles/set-up-git/ 
 ####Allt um Git
