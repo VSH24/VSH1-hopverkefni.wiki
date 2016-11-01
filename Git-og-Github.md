@@ -2,7 +2,7 @@
 https://help.github.com/articles/markdown-basics/<br>
 http://en.wikipedia.org/wiki/Markdown
 ####Github
-https://guides.github.com/activities/hello-world/
+https://guides.github.com/activities/hello-world/ <br>
 https://www.taniarascia.com/getting-started-with-git/
 ####Git
 https://help.github.com/articles/set-up-git/ 
