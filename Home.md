@@ -25,7 +25,6 @@ Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 	<li>Hverjar eru framtíðarhorfur leiksins eða hvenær var hætt að framleiða leikinn</li>
 	<li>Heimildaskrá</li>
 	<li>Ritgerðin á að vera á íslensku eða á móðurmáli nemenda.
-	<li>Setjið myndefni á vefsíðuna til að styðja framsetninguna, athugið að það þarf ekki að geyma myndir á github geymslunni.</li>
 </ol>
 Vefsíða er búin til um tölvueikinn og hún birt á tsuts.tskoli.is. <a href="http://tsuts.tskoli.is/2t/gjg/">Vísið á vef hópverkefnisins hér.</a>. Vefsíðan á að vera á íslensku eða á móðurmáli nemenda.
 
