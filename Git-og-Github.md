@@ -7,7 +7,7 @@ https://www.taniarascia.com/getting-started-with-git/
 ####Git
 https://help.github.com/articles/set-up-git/ 
 ####Allt um Git
-https://git-scm.com/doc
+https://git-scm.com/doc<br>
 https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf
 
 http://jameswillweb.github.io/github-for-web-designers/
