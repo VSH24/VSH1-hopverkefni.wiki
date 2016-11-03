@@ -14,7 +14,8 @@ Hóparnir halda utanum verkefnið með Github útgáfustjórnun
 		</ol>
 </ul>
 
-Öll skipulagning og undirbúningsvinna á að birta á geymslunni, Setjið inn heimildaskrá á wikisíðuna.
+Öll skipulagning og undirbúningsvinna á að birta á geymslunni. 
+Setjið inn heimildaskrá á wikisíðuna.
 Í ritgerðinni verður að koma fram eftirtalinn atriði:
 <ol>
 	<li>Hvaða tegund af tölvuleik er um að ræða</li>
