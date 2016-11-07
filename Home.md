@@ -27,6 +27,9 @@ Setjið inn heimildaskrá á wikisíðuna.
 	<li>Heimildaskrá</li>
 	<li>Ritgerðin á að vera á íslensku eða á móðurmáli nemenda.
 </ol>
-Vefsíða er búin til um tölvueikinn og hún birt á tsuts.tskoli.is. <a href="http://tsuts.tskoli.is/2t/gjg/">Vísið á vef hópverkefnisins hér.</a>. Vefsíðan á að vera á íslensku eða á móðurmáli nemenda.
-
+<ul>
+     <li>Vefsíða er búin til um tölvueikinn og hún birt á tsuts.tskoli.is. 
+</li><li>Vefsíðan á að vera á íslensku eða á móðurmáli nemenda
+</li><li>Setjið tengil á Github sem vísar á vefsíðuna.
+</li></ul>
 Tenglar á vefsíður hópverkefna verða settir hér: <a href="https://github.com/VSH24/VSH1-hopverkefni/wiki/H%C3%B3pverkefni-VSH1-hausti%C3%B0-2016">hópverkefni VSH1 2016</a>
