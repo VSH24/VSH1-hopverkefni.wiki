@@ -1,4 +1,3 @@
-#Heimildir
 ###Hér eru nokkrar slóðir um tölvuleiki
 <ul>
 <li><a href="http://neomam.com/industry/8-awe-inspiring-video-game-infographics/">8 Awe Inspiring Video Game Infographics</a> (myndrenningar yfir tölvuleiki)</li>
