@@ -1,3 +1,8 @@
+###Tenglar
+https://en.wikipedia.org/wiki/History_of_video_games
+http://www.computerhistory.org/timeline/graphics-games/
+https://techcrunch.com/2015/10/31/the-history-of-gaming-an-evolving-community/
+####Heimildir teknar af vef Salvarar K. Gissurardóttur: http://salvor.is/?p=357
 ###Hér eru nokkrar slóðir um tölvuleiki
 <ul>
 <li><a href="http://neomam.com/industry/8-awe-inspiring-video-game-infographics/">8 Awe Inspiring Video Game Infographics</a> (myndrenningar yfir tölvuleiki)</li>
@@ -64,8 +69,3 @@ Foreldrar ræða um tölvuleiki sem börn spila</li>
 <div>Nemendaritgerðir við aðra skóla</div>
 <div><a href="http://cmsw.mit.edu/game-worlds-study-video-game-criticism/">Game Worlds: A Study of Video Game Criticism</a> (MA ritgerð við Princeton 2013)</div>
 
-Heimildir teknar af vef Salvarar K. Gissurardóttur: http://salvor.is/?p=357
-
-https://en.wikipedia.org/wiki/History_of_video_games
-http://www.computerhistory.org/timeline/graphics-games/
-https://techcrunch.com/2015/10/31/the-history-of-gaming-an-evolving-community/
