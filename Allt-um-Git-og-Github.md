@@ -1,11 +1,11 @@
 ## Git útgáfustýring - Git version control system 
 
 ### Á Git geta nemendur:
-<ol>
-  <li>Unnið að sama verkefni í mismunandi útgáfum 
-  <li>Unnið í sama skjali eða kóða, í mismunandi greinum (e. branches)
-  <li>Búið til greinar og sett aftur í aðalskjalið(e. master)</li>
-</ol>
+*
+  * Unnið að sama verkefni í mismunandi útgáfum 
+  * Unnið í sama skjali eða kóða, í mismunandi greinum (e. branches)
+  * Búið til greinar og sett aftur í aðalskjalið(e. master)</li>
+
 
 ### Á Github geta nemendur:
 <ol>
