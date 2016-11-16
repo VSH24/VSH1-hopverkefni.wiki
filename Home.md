@@ -2,11 +2,12 @@
 ###Hér koma tenglar á vefsíður hópanna. 
 
 <ol>
-	<li>Vefur:
+	<li>####Titill verkefnis
 	<ul>
+		<li>Github reikningur:</li>
 		<li>Nafn</li>
 		<li>Nafn</li>
-		<li>Nafn</li>
+		<li>Vefsíða:</li>
 	</ul>
 	<li>Vefur:
 		<ul>
