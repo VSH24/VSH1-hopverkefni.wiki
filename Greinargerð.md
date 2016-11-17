@@ -1,6 +1,5 @@
 ###Nemendur gera grein fyrir 
-<ul><li>verkefninu - almenn lýsing
-</li><li>verkefnaskiptingu 
+<ul><li>hvernig gekk verkáætlunin eftir
 </li><li>samstarfi
 </li><li>vinnuframlagi 
 </ul>
