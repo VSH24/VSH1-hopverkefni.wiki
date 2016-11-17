@@ -4,10 +4,28 @@
 <ol>
 	<li><b>Titill verkefnis</b>
 	  <ul>
-		<li>Github reikningur:</li>
+		<li>https://github.com/agustorne/hjopvejerkefni-2/wiki</li>
+		<li>Alexander Smári Erlingsson</li>
+		<li>Ágúst Örn Eiðsson</li>
+		<li>Bergþór Ingi Birgisson</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
+	  </ul>
+        </li>
+	<li><b>Titill verkefnis</b>
+	  <ul>
+		<li>https://github.com/davidercool/VSH-Hopverkefni</li>
+		<li>Andri Snær Didriksen Ásmundsson</li>
+		<li>Davíð Bjarki Jónsson</li>
+		<li>Ísar Daði Pálsson</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
+	  </ul>
+        </li>
+	<li><b>Titill verkefnis</b>
+	  <ul>
+		<li>https://github.com/Tweezl/Tolvuleikja-Vefsida.git</li>
+		<li>Daníel Arnarsson</li>
 		<li>Nafn</li>
-		<li>Nafn</li>
-		<li>Vefsíða:</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
 	<li><b>Titill verkefnis</b>
@@ -15,7 +33,7 @@
 		<li>Github reikningur:</li>
 		<li>Nafn</li>
 		<li>Nafn</li>
-		<li>Vefsíða:</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
 	<li><b>Titill verkefnis</b>
@@ -23,7 +41,7 @@
 		<li>Github reikningur:</li>
 		<li>Nafn</li>
 		<li>Nafn</li>
-		<li>Vefsíða:</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
 	<li><b>Titill verkefnis</b>
@@ -31,7 +49,7 @@
 		<li>Github reikningur:</li>
 		<li>Nafn</li>
 		<li>Nafn</li>
-		<li>Vefsíða:</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
 	<li><b>Titill verkefnis</b>
@@ -39,7 +57,7 @@
 		<li>Github reikningur:</li>
 		<li>Nafn</li>
 		<li>Nafn</li>
-		<li>Vefsíða:</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
 	<li><b>Titill verkefnis</b>
@@ -47,23 +65,7 @@
 		<li>Github reikningur:</li>
 		<li>Nafn</li>
 		<li>Nafn</li>
-		<li>Vefsíða:</li>
-	  </ul>
-        </li>
-	<li><b>Titill verkefnis</b>
-	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
-		<li>Nafn</li>
-		<li>Vefsíða:</li>
-	  </ul>
-        </li>
-	<li><b>Titill verkefnis</b>
-	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
-		<li>Nafn</li>
-		<li>Vefsíða:</li>
+		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
 </ol>
