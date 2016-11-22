@@ -30,8 +30,8 @@
         </li>
 	<li><b>Titill verkefnis</b>
 	  <ul>
-		<li>Github reikningur:</li>
-		<li>Nafn</li>
+		<li>https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master</li>
+		<li>Fannar Hrafn</li>
 		<li>Nafn</li>
 		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
