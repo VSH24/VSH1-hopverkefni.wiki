@@ -28,7 +28,7 @@ https://services.github.com/kit/downloads/github-git-cheat-sheet.pdf<br>
 https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell <br>
 https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes<br>
 ####Glósur
-http://jameswillweb.github.io/github-for-web-designers/
+https://vsh24.github.io/VSH1-hopverkefni/
 ####Vefsíður á GitHub
   * https://pages.github.com/
   * https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/
