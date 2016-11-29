@@ -31,3 +31,4 @@ https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes<br>
 http://jameswillweb.github.io/github-for-web-designers/
 ####Vefsíður á GitHub
 https://pages.github.com/
+https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/
