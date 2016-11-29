@@ -29,7 +29,7 @@ https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell <br>
 https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes<br>
 ####Glósur
 https://vsh24.github.io/VSH1-hopverkefni/
-Some common .gitignore configurations
+Some common .gitignore configurations <br>
 https://gist.github.com/octocat/9257657
 ####Vefsíður á GitHub
   * https://pages.github.com/
