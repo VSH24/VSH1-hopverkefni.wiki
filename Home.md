@@ -68,18 +68,14 @@
 		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
-	<li><b>Dreifnám</b>
-	  <ul>
-		<li><b>Super Mario Bros</b><br>
-		  Eva Elfars<br>
-		  https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
-                </li>
-                <li><b>MineCraft</b><br>
-                  Friðfinnur Már Þrastarson<br>
-		  https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
-               </li>
-	  </ul>
-        </li>
-</ol>
-https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
+	</ul>>
+1. <b>Dreifnám</b>
+  * Super Mario Bros</b>
+     Eva Elfars
+     https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
+   *<b>MineCraft</b>
+     Friðfinnur Már Þrastarson<br>
+     https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
+
+
 
