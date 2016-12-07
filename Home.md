@@ -7,16 +7,16 @@
    * Bergþór Ingi Birgisson
    * https://github.com/agustorne/hjopvejerkefni-2/wiki
    * http://tsuts.tskoli.is/2t/3107002230/Hpverk/
-* **Grand Theft Auto** 
+* **Titill** 
    * Andri Snær Didriksen Ásmundsson
    * Davíð Bjarki Jónsson
    * Ísar Daði Pálsson
-   * https://github.com/davidercool/VSH-Hopverkefni 
-:cry: This repository is empty.
-* Titill
+   * https://github.com/davidercool/VSH-Hopverkefni :cry: This repository is empty.
+* **Grand Theft Auto** 
    * Daníel Arnarsson
    * https://github.com/Tweezl/Tolvuleikja-Vefsida.git
-* Titill
+
+* **Titill** 
    * Fannar Hrafn
    * https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
 
