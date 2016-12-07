@@ -20,7 +20,12 @@
 * **Titill** 
    * Fannar Hrafn
    * https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
-
+* **PAC-MAN**
+  * Jón Benediktsson
+  * Daniel Sebastian Stefanowicz
+  * https://github.com/CIAVan/Game
+  * https://ciavan.github.io/Game/
+* 
 ##Dreifnám
 * **Super Mario Bros**
    *  Eva Elfars
