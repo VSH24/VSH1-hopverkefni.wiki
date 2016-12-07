@@ -16,6 +16,7 @@
 * **Grand Theft Auto** 
   * Daníel Arnarsson
   * https://github.com/Tweezl/Tolvuleikja-Vefsida.git
+  * http://tsuts.tskoli.is/2t/1609002880/GrandTheftAuto/GTA.html
 * **Titill** 
    * Fannar Hrafn
    * https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
