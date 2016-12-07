@@ -13,8 +13,8 @@
    * Ísar Daði Pálsson
    * https://github.com/davidercool/VSH-Hopverkefni :cry: This repository is empty.
 * **Grand Theft Auto** 
-   * Daníel Arnarsson
-   * https://github.com/Tweezl/Tolvuleikja-Vefsida.git
+  * Daníel Arnarsson
+  * https://github.com/Tweezl/Tolvuleikja-Vefsida.git
 
 * **Titill** 
    * Fannar Hrafn
