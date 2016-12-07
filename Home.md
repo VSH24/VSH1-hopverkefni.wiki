@@ -21,6 +21,7 @@
    * Fannar Hrafn
    * Vytautas Sipavicius
    * https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
+   * http://tsuts.tskoli.is/2t/2601994049/lokahopverkefni/index.html
 * **PAC-MAN**
   * Jón Benediktsson
   * Daniel Sebastian Stefanowicz
