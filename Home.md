@@ -1,11 +1,12 @@
 ##Hópverkefni VSH1TO haust 2016.
 ###Hér koma tenglar á vefsíður hópanna. 
 
-* Titill
+* Counter Strike
    * Alexander Smári Erlingsson
    * Ágúst Örn Eiðsson
    * Bergþór Ingi Birgisson
    * https://github.com/agustorne/hjopvejerkefni-2/wiki
+   * http://tsuts.tskoli.is/2t/3107002230/Hpverk/
 * Titill
    * Andri Snær Didriksen Ásmundsson
    * Davíð Bjarki Jónsson
