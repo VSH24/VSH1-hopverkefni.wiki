@@ -68,9 +68,13 @@
 		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
+	<li><b>Dreifnám</b>
+	  <ul>
+		<li><b>Super Mario Bros</b></li>
+		<li>Eva Elfars</li>
+		<li> https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros</li>
+	  </ul>
+        </li>
 </ol>
-## Dreifnám
-  * Eva Elfars
-  ** https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
-  * 
+
 
