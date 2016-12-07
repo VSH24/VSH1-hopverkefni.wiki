@@ -1,24 +1,22 @@
 ##Hópverkefni VSH1TO haust 2016.
 ###Hér koma tenglar á vefsíður hópanna. 
 
-
-
-Alexander Smári Erlingsson
-Ágúst Örn Eiðsson</li>
-Bergþór Ingi Birgisson
-https://github.com/agustorne/hjopvejerkefni-2/wiki
-
-Andri Snær Didriksen Ásmundsson</li>
-Davíð Bjarki Jónsson</li>
-Ísar Daði Pálsson</li>
-https://github.com/davidercool/VSH-Hopverkefni
-
-Daníel Arnarsson
-https://github.com/Tweezl/Tolvuleikja-Vefsida.git
-
-Fannar Hrafn
-https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
-
+* Titill
+  Alexander Smári Erlingsson
+  Ágúst Örn Eiðsson
+  Bergþór Ingi Birgisson
+  https://github.com/agustorne/hjopvejerkefni-2/wiki
+* Titill
+  Andri Snær Didriksen Ásmundsson
+  Davíð Bjarki Jónsson
+  Ísar Daði Pálsson
+  https://github.com/davidercool/VSH-Hopverkefni
+* Titill
+  Daníel Arnarsson
+  https://github.com/Tweezl/Tolvuleikja-Vefsida.git
+* Titill
+  Fannar Hrafn
+  https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
 
 ##Dreifnám
   *  **Super Mario Bros
