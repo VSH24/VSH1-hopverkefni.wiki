@@ -19,12 +19,9 @@
   https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
 
 ##Dreifnám
-  *  **Super Mario Bros
-     Eva Elfars<br>
-     https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
-  *  **MineCraft
-     Friðfinnur Már Þrastarson<br>
-     https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
-
-
-
+*  Super Mario Bros
+   Eva Elfars<br>
+   https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
+*  MineCraft
+   Friðfinnur Már Þrastarson<br>
+   https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
