@@ -2,9 +2,9 @@
 ###Hér koma tenglar á vefsíður hópanna. 
 
 * Titill
-    Alexander Smári Erlingsson
-    Ágúst Örn Eiðsson
-    Bergþór Ingi Birgisson
+    Alexander Smári Erlingsson<br>
+    Ágúst Örn Eiðsson<br>
+    Bergþór Ingi Birgisson<br>
     https://github.com/agustorne/hjopvejerkefni-2/wiki
 * Titill
   Andri Snær Didriksen Ásmundsson
