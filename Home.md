@@ -7,7 +7,7 @@
    * Bergþór Ingi Birgisson
    * https://github.com/agustorne/hjopvejerkefni-2/wiki
    * http://tsuts.tskoli.is/2t/3107002230/Hpverk/
-* Titill
+* **Grand Theft Auto** 
    * Andri Snær Didriksen Ásmundsson
    * Davíð Bjarki Jónsson
    * Ísar Daði Pálsson
