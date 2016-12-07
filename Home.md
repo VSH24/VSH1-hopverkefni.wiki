@@ -17,8 +17,9 @@
   * Daníel Arnarsson
   * https://github.com/Tweezl/Tolvuleikja-Vefsida.git
   * http://tsuts.tskoli.is/2t/1609002880/GrandTheftAuto/GTA.html
-* **Titill** 
+* **Dark Souls** 
    * Fannar Hrafn
+   * Vytautas Sipavicius
    * https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
 * **PAC-MAN**
   * Jón Benediktsson
