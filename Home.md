@@ -2,26 +2,26 @@
 ###Hér koma tenglar á vefsíður hópanna. 
 
 * Titill
-    Alexander Smári Erlingsson<br>
-    Ágúst Örn Eiðsson<br>
-    Bergþór Ingi Birgisson<br>
-    https://github.com/agustorne/hjopvejerkefni-2/wiki
+   * Alexander Smári Erlingsson
+   * Ágúst Örn Eiðsson
+   * Bergþór Ingi Birgisson
+   * https://github.com/agustorne/hjopvejerkefni-2/wiki
 * Titill
-    Andri Snær Didriksen Ásmundsson<br>
-    Davíð Bjarki Jónsson<br>
-    Ísar Daði Pálsson<br>
-    https://github.com/davidercool/VSH-Hopverkefni
+   * Andri Snær Didriksen Ásmundsson
+   * Davíð Bjarki Jónsson
+   * Ísar Daði Pálsson
+   * https://github.com/davidercool/VSH-Hopverkefni
 * Titill
-    Daníel Arnarsson<br>
+    Daníel Arnarsson
     https://github.com/Tweezl/Tolvuleikja-Vefsida.git
 * Titill
-    Fannar Hrafn<br>
-    https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
+   * Fannar Hrafn
+   * https://github.com/FannarHrafn/VSH-Hopverkefni-2/tree/master
 
 ##Dreifnám
 *  Super Mario Bros
-     Eva Elfars
-     https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
+   *  Eva Elfars
+   *  https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
 *  MineCraft
-     Friðfinnur Már Þrastarson
-     https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
+   *  Friðfinnur Már Þrastarson
+   *  https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
