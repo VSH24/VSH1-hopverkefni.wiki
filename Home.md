@@ -1,7 +1,7 @@
 ##Hópverkefni VSH1TO haust 2016.
 ###Hér koma tenglar á vefsíður hópanna. 
 
-* Counter Strike
+* **Counter Strike**
    * Alexander Smári Erlingsson
    * Ágúst Örn Eiðsson
    * Bergþór Ingi Birgisson
@@ -11,7 +11,8 @@
    * Andri Snær Didriksen Ásmundsson
    * Davíð Bjarki Jónsson
    * Ísar Daði Pálsson
-   * https://github.com/davidercool/VSH-Hopverkefni
+   * https://github.com/davidercool/VSH-Hopverkefni 
+:cry: This repository is empty.
 * Titill
    * Daníel Arnarsson
    * https://github.com/Tweezl/Tolvuleikja-Vefsida.git
