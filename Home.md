@@ -68,7 +68,8 @@
 		<li>Vefsíða:http:tsuts.tskoli.is/2t/</li>
 	  </ul>
         </li>
-	</ul>>
+</ul>
+
 1. <b>Dreifnám</b>
   * Super Mario Bros</b>
      Eva Elfars
