@@ -15,6 +15,7 @@
    * http://tsuts.tskoli.is/2t/1804003030/H%C3%B3pverkefni/index.html
 * **Grand Theft Auto** 
   * Daníel Arnarsson
+  * Hafsteinn Birkisson
   * https://github.com/Tweezl/Tolvuleikja-Vefsida.git
   * http://tsuts.tskoli.is/2t/1609002880/GrandTheftAuto/GTA.html
 * **Dark Souls** 
