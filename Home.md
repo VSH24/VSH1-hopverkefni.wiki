@@ -70,12 +70,12 @@
         </li>
 	<li><b>Dreifnám</b>
 	  <ul>
-		<li><b>Super Mario Bros</b>
-		  Eva Elfars
+		<li><b>Super Mario Bros</b><br>
+		  Eva Elfars<br>
 		  https://github.com/evaelfars/evaelfars/wiki/Super-Mario-Bros
                 </li>
-                <li><b>MineCraft</b>
-                  Friðfinnur Már Þrastarson
+                <li><b>MineCraft</b><br>
+                  Friðfinnur Már Þrastarson<br>
 		  https://github.com/TNTINC/VSH1A3DU-Verkefni/wiki
                </li>
 	  </ul>
