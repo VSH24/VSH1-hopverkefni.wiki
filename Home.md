@@ -25,7 +25,11 @@
   * Daniel Sebastian Stefanowicz
   * https://github.com/CIAVan/Game
   * https://ciavan.github.io/Game/
-* 
+* **Overwatch**
+  * Eyjólfur Júlíus Árnason
+  * Kaj Arnar Jörgensen
+  * Þórður Jónatansson
+  * http://tsuts.tskoli.is/2t/0711992829/Overwatch/overwatch.html
 ##Dreifnám
 * **Super Mario Bros**
    *  Eva Elfars
