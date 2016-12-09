@@ -37,6 +37,7 @@
 * **Battlefield**
   * Hrannar Örn Eyþórsson
   * Sigurður Axel Árnason
+   https://github.com/SigurdurAxel/Hopaverkefni-2
   * http://tsuts.tskoli.is/2t/1007002630/h%C3%B3paverkefni/index.html
 
 
